@@ -9,12 +9,13 @@ I'm a Business Analyst in Ottawa working on ERP, supply chain, procurement and i
 | Project | Business question | Technique | Result |
 | --- | --- | --- | --- |
 | [supplier-allocation-milp](https://github.com/arshdeepdandiala/supplier-allocation-milp) | How should we split orders across suppliers with price breaks, capacity and risk limits? | MILP (Pyomo, HiGHS) | 6.4% ($45k) cheaper than a rule-following buyer, with every quality and diversification rule met |
+| [demand-forecast-replenishment](https://github.com/arshdeepdandiala/demand-forecast-replenishment) | How much stock should a store hold per item when demand is lumpy and uncertain? | Forecasting (LightGBM, ETS, TSB) + safety-stock optimisation + simulation | Same 97.4% availability with 27% less inventory than a weeks-of-supply rule, on a year of held-out Walmart M5 data |
 
-_More projects coming: forecasting and replenishment, multi-echelon inventory, lot sizing, vehicle routing (C++), Canadian network design._
+_More projects coming: multi-echelon inventory, lot sizing, vehicle routing (C++), Canadian network design._
 
 ## Skills
 
-Python (pandas, NumPy) · Pyomo / PuLP · Google OR-Tools (routing, CP-SAT) · HiGHS / CBC · SimPy · statsforecast · SQL · Power BI · pytest · GitHub Actions
+Python (pandas, NumPy) · Pyomo / PuLP · Google OR-Tools (routing, CP-SAT) · HiGHS / CBC · SimPy · statsforecast · LightGBM · SQL · Power BI · pytest · GitHub Actions
 
 ## Contact
 
