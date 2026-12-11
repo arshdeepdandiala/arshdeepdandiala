@@ -8,7 +8,7 @@ I'm a Business Analyst in Ottawa working on ERP, supply chain, procurement and i
 
 | Project | Business question | Technique | Result |
 | --- | --- | --- | --- |
-| [supplier-allocation-milp](https://github.com/arshdeepdandiala/supplier-allocation-milp) | How should we split orders across suppliers with price breaks, capacity and risk limits? | MILP (Pyomo, HiGHS) | _in progress_ |
+| [supplier-allocation-milp](https://github.com/arshdeepdandiala/supplier-allocation-milp) | How should we split orders across suppliers with price breaks, capacity and risk limits? | MILP (Pyomo, HiGHS) | 6.4% ($45k) cheaper than a rule-following buyer, with every quality and diversification rule met |
 
 _More projects coming: forecasting and replenishment, multi-echelon inventory, lot sizing, vehicle routing, shift scheduling._
 
