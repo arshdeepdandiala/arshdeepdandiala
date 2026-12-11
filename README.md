@@ -10,7 +10,7 @@ I'm a Business Analyst in Ottawa working on ERP, supply chain, procurement and i
 | --- | --- | --- | --- |
 | [supplier-allocation-milp](https://github.com/arshdeepdandiala/supplier-allocation-milp) | How should we split orders across suppliers with price breaks, capacity and risk limits? | MILP (Pyomo, HiGHS) | 6.4% ($45k) cheaper than a rule-following buyer, with every quality and diversification rule met |
 
-_More projects coming: forecasting and replenishment, multi-echelon inventory, lot sizing, vehicle routing, shift scheduling._
+_More projects coming: forecasting and replenishment, multi-echelon inventory, lot sizing, vehicle routing (C++), Canadian network design._
 
 ## Skills
 
@@ -18,4 +18,4 @@ Python (pandas, NumPy) · Pyomo / PuLP · Google OR-Tools (routing, CP-SAT) · H
 
 ## Contact
 
-arshdeepdandiala@gmail.com
+[LinkedIn](https://www.linkedin.com/in/arshdeepdandial/) · arshdeepdandiala@gmail.com
