@@ -18,7 +18,3 @@ _More projects coming: vehicle routing (C++), Canadian network design._
 ## Skills
 
 Python (pandas, NumPy) · Pyomo / PuLP · Google OR-Tools (routing, CP-SAT) · HiGHS / CBC · SimPy · Monte Carlo simulation · statsforecast · LightGBM · SQL · Power BI · pytest · GitHub Actions
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/arshdeepdandial/) · arshdeepdandiala@gmail.com
